@@ -48,18 +48,10 @@
           "settings": {
             "proxy-url": "apps/proxy"
           }
-        },
-        "foyer_freud_museum_exhibition_date_xcm487": {
-          "type": "shopify://apps/foyer-freud-museum/blocks/exhibition_date/0199a074-9cb7-71ef-897e-86b309352c90",
-          "disabled": true,
-          "settings": {
-            "proxy-url": "apps/proxy"
-          }
         }
       },
       "block_order": [
-        "foyer_ticketing_exhibition_date_8NthgH",
-        "foyer_freud_museum_exhibition_date_xcm487"
+        "foyer_ticketing_exhibition_date_8NthgH"
       ],
       "settings": {
         "include_margins": true

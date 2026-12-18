@@ -143,11 +143,6 @@
     },
     "content_for_index": [],
     "blocks": {
-      "1331751956769120012": {
-        "type": "shopify://apps/foyer-freud-museum/blocks/cart_validator/0199a074-9cb7-71ef-897e-86b309352c90",
-        "disabled": false,
-        "settings": {}
-      },
       "13762318497758424536": {
         "type": "shopify://apps/eu-widerruf-button/blocks/button_css_embed/019b2ca9-9838-7858-9694-3a8051afa76e",
         "disabled": false,
@@ -189,6 +184,16 @@
       "17135229265405203036": {
         "type": "shopify://apps/quicky/blocks/quickBanner/3421d53e-fb02-449c-a9ef-daf28f28450a",
         "disabled": false,
+        "settings": {}
+      },
+      "12386605147511322744": {
+        "type": "shopify://apps/foyer-ticketing/blocks/cart_validator/019f6622-d448-72ba-9221-cf08d62d86da",
+        "disabled": false,
+        "settings": {}
+      },
+      "1331751956769120012": {
+        "type": "shopify://apps/foyer-freud-museum/blocks/cart_validator/0199a074-9cb7-71ef-897e-86b309352c90",
+        "disabled": true,
         "settings": {}
       }
     },
