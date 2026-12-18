@@ -46,7 +46,7 @@
         "foyer_ticketing_exhibition_date_4dxcyg": {
           "type": "shopify://apps/foyer-ticketing/blocks/exhibition_date/019f6622-d448-72ba-9221-cf08d62d86da",
           "settings": {
-            "proxy-url": "apps/proxy"
+            "proxy-url": "apps/proxy-1"
           }
         }
       },
